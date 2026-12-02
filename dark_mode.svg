@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="481" viewBox="0 0 1020 481">
+  <style>
+    text {
+      font-family: "Consolas", "SFMono-Regular", "Liberation Mono", "Menlo", monospace;
+      font-size: 13px;
+    }
+  </style>
+  <rect x="1" y="1" width="1018" height="479" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <g id="ascii-art">
+    <text x="20" y="36" fill="#c9d1d9" xml:space="preserve">                         ..: :::::</text>
+    <text x="20" y="53" fill="#c9d1d9" xml:space="preserve">                    :. ...       ...:</text>
+    <text x="20" y="70" fill="#c9d1d9" xml:space="preserve">                 :..  .....     ...  .:</text>
+    <text x="20" y="87" fill="#c9d1d9" xml:space="preserve">                .    .....     .....   .</text>
+    <text x="20" y="104" fill="#c9d1d9" xml:space="preserve">               .    ...           .......:</text>
+    <text x="20" y="121" fill="#c9d1d9" xml:space="preserve">              :   ...   ..::::-:.  ..... .</text>
+    <text x="20" y="138" fill="#c9d1d9" xml:space="preserve">              .     :-:+####%%%%#*=...</text>
+    <text x="20" y="155" fill="#c9d1d9" xml:space="preserve">              :    -*+#%#%%%%#%%%%#*+    .</text>
+    <text x="20" y="172" fill="#c9d1d9" xml:space="preserve">               .  .+*#%%%%####%%%%%##- .</text>
+    <text x="20" y="189" fill="#c9d1d9" xml:space="preserve">               :  =+==++*#%%%%#**++=+#- :</text>
+    <text x="20" y="206" fill="#c9d1d9" xml:space="preserve">              -=-.++=+++=+####+=+++++#-:*=</text>
+    <text x="20" y="223" fill="#c9d1d9" xml:space="preserve">              -+=:+*=*=-***##***-=*+#%=-*+:</text>
+    <text x="20" y="240" fill="#c9d1d9" xml:space="preserve">               -+=+#%#######%##%##%%%%+**</text>
+    <text x="20" y="257" fill="#c9d1d9" xml:space="preserve">                ===*####%##%%%%#####%#=*</text>
+    <text x="20" y="274" fill="#c9d1d9" xml:space="preserve">                  -*#%#%#++****#%###%+:</text>
+    <text x="20" y="291" fill="#c9d1d9" xml:space="preserve">                  :=####%#****#%###%#-</text>
+    <text x="20" y="308" fill="#c9d1d9" xml:space="preserve">                   :=*%#**++++**#%%#-:</text>
+    <text x="20" y="325" fill="#c9d1d9" xml:space="preserve">                    :-+#%#*++*#%%*++-+*= ==</text>
+    <text x="20" y="342" fill="#c9d1d9" xml:space="preserve">               +=+*=:===+###%%#*++*%=-*@#+#*:</text>
+    <text x="20" y="359" fill="#c9d1d9" xml:space="preserve">             =*+=#*:-+++=-=====+*%%%*:*@%+#%*+</text>
+    <text x="20" y="376" fill="#c9d1d9" xml:space="preserve">            *##%**#+=++**===++*#%%%#**@#*#%%%%=</text>
+    <text x="20" y="393" fill="#c9d1d9" xml:space="preserve">         =+***#%@%##*+=+**+**##%###*#%##%%%###%%#*=</text>
+    <text x="20" y="410" fill="#c9d1d9" xml:space="preserve">    -=*#%%###****#%##%#*+****###**#######*#%%@%%%@@%#+</text>
+    <text x="20" y="427" fill="#c9d1d9" xml:space="preserve">  =*%%@@@@##%%%######*####%%%%%####*###%#%@@%%#%%%%%@@%*</text>
+    <text x="20" y="444" fill="#c9d1d9" xml:space="preserve"> +##%%%%%%#%@%%@%%%@%%##*%%%%%#%%##%%@%#%@%%##%@%%%%%%%@</text>
+  </g>
+  <g id="neofetch-info">
+    <text x="475" y="40" xml:space="preserve"><tspan fill="#58a6ff" font-weight="bold">quocvuong2210@github </tspan><tspan fill="#484f58">-------------------------------------------</tspan></text>
+    <text x="475" y="57" xml:space="preserve"><tspan fill="#ffa657">. Name: </tspan><tspan fill="#484f58">.......................................... </tspan><tspan fill="#a5d6ff">Bùi Quốc Vương</tspan></text>
+    <text x="475" y="74" xml:space="preserve"><tspan fill="#ffa657">. OS: </tspan><tspan fill="#484f58">......................................... </tspan><tspan fill="#a5d6ff">Windows 10, Linux</tspan></text>
+    <text x="475" y="108" xml:space="preserve"><tspan fill="#ffa657">. Languages.Programming: </tspan><tspan fill="#484f58">................ </tspan><tspan fill="#a5d6ff">Python, JavaScript, C++</tspan></text>
+    <text x="475" y="125" xml:space="preserve"><tspan fill="#ffa657">. Languages.Computer: </tspan><tspan fill="#484f58">..................... </tspan><tspan fill="#a5d6ff">HTML, CSS, JSON, YAML</tspan></text>
+    <text x="475" y="142" xml:space="preserve"><tspan fill="#ffa657">. Languages.Real: </tspan><tspan fill="#484f58">........................... </tspan><tspan fill="#a5d6ff">Vietnamese, English</tspan></text>
+    <text x="475" y="176" xml:space="preserve"><tspan fill="#58a6ff" font-weight="bold">- Contact </tspan><tspan fill="#484f58">------------------------------------------------------</tspan></text>
+    <text x="475" y="193" xml:space="preserve"><tspan fill="#ffa657">. Email: </tspan><tspan fill="#484f58">............................. </tspan><tspan fill="#a5d6ff">buiquocvuong2310@gmail.com</tspan></text>
+    <text x="475" y="210" xml:space="preserve"><tspan fill="#ffa657">. Phone: </tspan><tspan fill="#484f58">............................................. </tspan><tspan fill="#a5d6ff">0702399908</tspan></text>
+    <text x="475" y="227" xml:space="preserve"><tspan fill="#ffa657">. GitHub: </tspan><tspan fill="#484f58">......................................... </tspan><tspan fill="#a5d6ff">quocvuong2210</tspan></text>
+    <text x="475" y="261" xml:space="preserve"><tspan fill="#58a6ff" font-weight="bold">- GitHub Stats </tspan><tspan fill="#484f58">-------------------------------------------------</tspan></text>
+    <text x="475" y="278" xml:space="preserve"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">... </tspan><tspan fill="#a5d6ff">0 (Contributed: 0)</tspan><tspan fill="#484f58"> | </tspan><tspan fill="#ffa657">Stars: </tspan><tspan fill="#484f58">....................... </tspan><tspan fill="#a5d6ff">0</tspan></text>
+    <text x="475" y="295" xml:space="preserve"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">.................. </tspan><tspan fill="#a5d6ff">0</tspan><tspan fill="#484f58"> | </tspan><tspan fill="#ffa657">Followers: </tspan><tspan fill="#484f58">................... </tspan><tspan fill="#a5d6ff">0</tspan></text>
+    <text x="475" y="312" xml:space="preserve"><tspan fill="#ffa657">. Lines of Code on GitHub: </tspan><tspan fill="#484f58">....................... </tspan><tspan fill="#a5d6ff">0</tspan><tspan fill="#484f58"> ( </tspan><tspan fill="#3fb950">0++</tspan><tspan fill="#484f58">, </tspan><tspan fill="#f85149">0--</tspan><tspan fill="#484f58"> )</tspan></text>
+  </g>
+</svg>
