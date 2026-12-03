@@ -17,8 +17,8 @@ PROFILE = {
     "handle": f"{USER_NAME}@github",
     "name": "Bùi Quốc Vương",
     "os": "Windows 10, Linux",
-    "languages_programming": "Python, JavaScript, C++",
-    "languages_computer": "HTML, CSS, JSON, YAML",
+    "languages_programming": "Java, Python, TypeScript, JavaScript, SQL",
+    "languages_computer": "HTML, CSS, JSON, YAML, XML",
     "languages_real": "Vietnamese, English",
     "email": "buiquocvuong2310@gmail.com",
     "phone": "0702399908",
@@ -26,7 +26,7 @@ PROFILE = {
 }
 
 GRAPHQL_URL = "https://api.github.com/graphql"
-RIGHT_COL_WIDTH = 64  # Character width for right-hand neofetch block
+RIGHT_COL_WIDTH = 68  # Character width for right-hand neofetch block
 
 THEMES = {
     "dark": {
@@ -233,13 +233,14 @@ def make_loc_tspans(stats: dict[str, int], theme: dict[str, str], width: int = R
 def render_svg(ascii_lines: list[str], stats: dict[str, int], theme_name: str) -> str:
     """Render the complete Neofetch SVG for the given theme."""
     t = THEMES[theme_name]
-    line_height = 17
+    ascii_line_height = 14
+    info_line_height = 17
     ascii_y_start = 36
     info_y_start = 40
 
     ascii_elements = []
     for idx, line in enumerate(ascii_lines):
-        y = ascii_y_start + idx * line_height
+        y = ascii_y_start + idx * ascii_line_height
         ascii_elements.append(
             f'    <text x="20" y="{y}" fill="{t["ascii"]}" xml:space="preserve">{html.escape(line)}</text>'
         )
@@ -280,22 +281,25 @@ def render_svg(ascii_lines: list[str], stats: dict[str, int], theme_name: str) -
     for idx, row in enumerate(info_rows):
         if row is None:
             continue
-        y = info_y_start + idx * line_height
+        y = info_y_start + idx * info_line_height
         info_elements.append(
             f'    <text x="475" y="{y}" xml:space="preserve">{row}</text>'
         )
 
-    svg_height = max(ascii_y_start + len(ascii_lines) * line_height + 20, 460)
+    svg_height = max(ascii_y_start + len(ascii_lines) * ascii_line_height + 20, 460)
     return "\n".join(
         [
-            f'<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="{svg_height}" viewBox="0 0 1020 {svg_height}">',
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="{svg_height}" viewBox="0 0 1050 {svg_height}">',
             "  <style>",
             "    text {",
             '      font-family: "Consolas", "SFMono-Regular", "Liberation Mono", "Menlo", monospace;',
             "      font-size: 13px;",
             "    }",
+            "    #ascii-art text {",
+            "      font-size: 11px;",
+            "    }",
             "  </style>",
-            f'  <rect x="1" y="1" width="1018" height="{svg_height - 2}" rx="10" fill="{t["bg"]}" stroke="{t["border"]}" stroke-width="1.5"/>',
+            f'  <rect x="1" y="1" width="1048" height="{svg_height - 2}" rx="10" fill="{t["bg"]}" stroke="{t["border"]}" stroke-width="1.5"/>',
             '  <g id="ascii-art">',
             *ascii_elements,
             "  </g>",
